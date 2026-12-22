@@ -11,7 +11,7 @@
 | **Magalu** | Encontrei cerca de 10 mil pedidos por mês que o analytics não via, por causa de um limite no dataLayer |
 | **Hering**, pela i-Cherry/WPP | Compras sem origem ("not set") de 30% para menos de 10%, com GTM Server-Side e Measurement Protocol |
 | **Uncover** | Dados de 12 marcas estruturados para Marketing Mix Model, com uma definição única de KPIs |
-| **Cadastra** | 5 dashboards reunidos em um só no Looker Studio |
+| **Projetos** | 5 dashboards reunidos em um só no Looker Studio |
 
 ## Ferramentas
 
