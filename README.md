@@ -2,7 +2,7 @@
 
 **Analista de Web Analytics e mensuração.** Há 4 anos cuido para que os dados de grandes operações digitais estejam completos e sirvam para decidir.
 
-[LinkedIn](https://www.linkedin.com/in/gabrielbudnik/)
+**[Ver portfólio](https://gmfbudnik.github.io)** · [Portfolio in English](https://gmfbudnik.github.io/#en) · [LinkedIn](https://www.linkedin.com/in/gabrielbudnik/)
 
 ## Resultados
 
