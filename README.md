@@ -1,17 +1,27 @@
-### Olá, eu sou Gabriel Budnik! 
- 
-- 💼 Atuando como Web Analytics
-- 🎓 Formado em Engenharia de Software
+# Olá, eu sou Gabriel Budnik
 
-  <div style="display: inline_block"><br>
-  <img align="center" alt="Gabriel-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Gabriel-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Gabriel-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Gabriel-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Gabriel-Flutter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" />
-  <img align="center" alt="Gabriel-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-         
-          
+**Analista de Web Analytics e mensuração.** Há 4 anos cuido para que os dados de grandes operações digitais estejam completos e sirvam para decidir.
 
-          
-                
+[LinkedIn](https://www.linkedin.com/in/gabrielbudnik/)
+
+## Resultados
+
+| Onde | O que mudou |
+|---|---|
+| **Magalu** | Encontrei cerca de 10 mil pedidos por mês que o analytics não via, por causa de um limite no dataLayer |
+| **Hering**, pela i-Cherry/WPP | Compras sem origem ("not set") de 30% para menos de 10%, com GTM Server-Side e Measurement Protocol |
+| **Uncover** | Dados de 12 marcas estruturados para Marketing Mix Model, com uma definição única de KPIs |
+| **Cadastra** | 5 dashboards reunidos em um só no Looker Studio |
+
+## Ferramentas
+
+- **Coletar:** GTM Web e Server-Side, dataLayer, Measurement Protocol, Consent Mode v2, Meta CAPI, Enhanced Conversions
+- **Analisar:** GA4, Firebase, AppsFlyer, Adjust, testes A/B, incrementalidade, MMM
+- **Organizar:** BigQuery, GCP, SQL, ETL, Python (básico)
+- **Comunicar:** Looker Studio, Power BI
+
+Formação em Engenharia de Software (UniCesumar). Disponível para trabalho 100% remoto, no Brasil e no exterior.
+
+---
+
+**In English:** Web Analytics and measurement analyst with 4 years of experience in GA4, server-side GTM and BigQuery for large e-commerce operations. Available for fully remote work.
